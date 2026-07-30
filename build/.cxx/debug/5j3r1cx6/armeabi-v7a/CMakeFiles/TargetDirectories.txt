@@ -1,0 +1,2 @@
+F:/StudioProjects/FREELANCE/Tanseeq App/build/.cxx/debug/5j3r1cx6/armeabi-v7a/CMakeFiles/edit_cache.dir
+F:/StudioProjects/FREELANCE/Tanseeq App/build/.cxx/debug/5j3r1cx6/armeabi-v7a/CMakeFiles/rebuild_cache.dir
