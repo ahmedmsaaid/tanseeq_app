@@ -1,16 +1,35 @@
-# tanseeq
+# Tanseeq — University Admission Predictor
 
-A new Flutter project.
+A Flutter app that helps Egyptian high-school graduates see which faculties they can realistically get into. Enter a score and section, and the app predicts acceptance using previous years' minimum admission scores.
 
-## Getting Started
+**Live demo:** https://tanseeq-app-jet.vercel.app
+**API:** [tanseeqBackEnd](https://github.com/ahmedmsaaid/tanseeqBackEnd)
 
-This project is a starting point for a Flutter application.
+## Features
 
-A few resources to get you started if this is your first Flutter project:
+- **Predict:** acceptance chances per faculty for a given score and section (science, maths, literary)
+- **Explore:** browse faculties by university, city and category, with details and career paths
+- **Compare:** put faculties side by side
+- Works on mobile and as a web build
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Structure
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```
+lib/
+├── core/        # API endpoints, theme, prediction helper, local fallback data
+└── features/
+    ├── home/
+    ├── prediction/
+    ├── explore/
+    ├── compare/
+    └── developer/
+```
+
+Deliberately small: `http` for networking and plain Flutter state, no state-management package. The interesting part is the full-stack loop — the API it talks to is mine as well.
+
+## Running it
+
+```bash
+flutter pub get
+flutter run -d chrome
+```
